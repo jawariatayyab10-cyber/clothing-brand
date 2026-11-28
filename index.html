@@ -1,0 +1,1150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURELLE | Women's Fashion</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --cream: #faf7f2;
+    --pink: #ead5d0;
+    --brown: #49372f;
+    --dark: #25201e;
+    --gold: #b18a65;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* ANNOUNCEMENT */
+
+.announcement {
+    background: var(--brown);
+    color: white;
+    text-align: center;
+    padding: 11px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* HEADER */
+
+header {
+    background: rgba(250,247,242,0.97);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    letter-spacing: 5px;
+    font-weight: 600;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+}
+
+nav a {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-actions button {
+    background: none;
+    border: none;
+    font-size: 21px;
+}
+
+.cart-count {
+    font-size: 11px;
+    background: var(--brown);
+    color: white;
+    border-radius: 50%;
+    padding: 3px 6px;
+    vertical-align: top;
+}
+
+.menu-btn {
+    display: none;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    background:
+    linear-gradient(90deg, rgba(30,20,15,.48), rgba(30,20,15,.03)),
+    url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=2000&q=90');
+    background-position: center 35%;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content .small {
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 1.12;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 410px;
+    margin-bottom: 32px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: var(--cream);
+    color: var(--brown);
+    padding: 16px 34px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    border: 1px solid var(--cream);
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    background: transparent;
+    color: white;
+}
+
+/* BENEFITS */
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    text-align: center;
+    padding: 30px 7%;
+    background: white;
+    gap: 20px;
+}
+
+.benefit h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.benefit p {
+    font-size: 12px;
+    color: #888;
+}
+
+/* SECTION COMMON */
+
+.section {
+    padding: 85px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading .subtitle {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 45px);
+    font-weight: 400;
+}
+
+/* CATEGORIES */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.category {
+    position: relative;
+    overflow: hidden;
+    height: 420px;
+    cursor: pointer;
+}
+
+.category img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.category:hover img {
+    transform: scale(1.07);
+}
+
+.category-info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 60px 15px 30px;
+    color: white;
+    background: linear-gradient(transparent,rgba(0,0,0,.55));
+}
+
+.category-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.category-info span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+    background: #eee;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: white;
+    padding: 7px 12px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.product-details {
+    padding: 18px 15px 20px;
+}
+
+.product-details h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.product-details p {
+    font-size: 12px;
+    color: #999;
+    margin: 8px 0;
+}
+
+.price {
+    font-weight: 600;
+    color: var(--brown);
+}
+
+.add-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: var(--brown);
+    border: 1px solid var(--brown);
+    color: white;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    transition: .3s;
+}
+
+.add-btn:hover {
+    background: white;
+    color: var(--brown);
+}
+
+/* BANNER */
+
+.promo {
+    min-height: 450px;
+    background:
+    linear-gradient(rgba(40,25,20,.35),rgba(40,25,20,.35)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=90');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.promo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px,6vw,65px);
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.promo p {
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+
+.promo .primary-btn {
+    background: white;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    background: #f0e7df;
+}
+
+.about img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.about-content .subtitle {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    font-weight: 400;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.about-content p {
+    color: #71645e;
+    line-height: 2;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.dark-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: var(--brown);
+    color: white;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+    text-align: center;
+    padding: 85px 20px;
+    background: white;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.newsletter p {
+    color: #888;
+    font-size: 13px;
+    margin: 15px 0 25px;
+}
+
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    max-width: 480px;
+    margin: auto;
+}
+
+.newsletter input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.newsletter button {
+    background: var(--brown);
+    color: white;
+    border: none;
+    padding: 0 24px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #302622;
+    color: white;
+    padding: 65px 7% 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.footer-about {
+    color: #c0b4ad;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 300px;
+}
+
+.footer-column h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-column a {
+    display: block;
+    color: #c0b4ad;
+    font-size: 12px;
+    margin-bottom: 13px;
+    transition: .3s;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #594b43;
+    padding-top: 25px;
+    font-size: 11px;
+    color: #b8aaa1;
+}
+
+/* CART DRAWER */
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.4);
+    z-index: 2000;
+    display: none;
+}
+
+.cart-overlay.active {
+    display: block;
+}
+
+.cart-panel {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: min(400px,100%);
+    background: white;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.cart-header h2 {
+    font-family: 'Playfair Display',serif;
+    font-weight: 400;
+}
+
+.close-cart {
+    border: none;
+    background: none;
+    font-size: 25px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+    font-size: 13px;
+}
+
+.cart-item button {
+    background: none;
+    border: none;
+    color: #b45d52;
+}
+
+.cart-total {
+    margin-top: 25px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.checkout {
+    width: 100%;
+    background: var(--brown);
+    color: white;
+    border: none;
+    padding: 15px;
+    margin-top: 20px;
+    letter-spacing: 2px;
+}
+
+/* MOBILE */
+
+@media(max-width: 900px) {
+    header {
+        padding: 17px 5%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .product-image {
+        height: 310px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width: 650px) {
+    .logo {
+        font-size: 26px;
+        letter-spacing: 3px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        background: var(--cream);
+        padding: 10px 25px 20px;
+        box-shadow: 0 10px 15px rgba(0,0,0,.05);
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .header-actions {
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 570px;
+        background-position: 60% center;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .benefits {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    .category {
+        height: 390px;
+    }
+
+    .products {
+        gap: 12px;
+    }
+
+    .product-image {
+        height: 245px;
+    }
+
+    .product-details {
+        padding: 12px 9px;
+    }
+
+    .product-details h3 {
+        font-size: 16px;
+    }
+
+    .product-details p {
+        font-size: 11px;
+    }
+
+    .add-btn {
+        font-size: 10px;
+        padding: 10px 4px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about img {
+        height: 370px;
+    }
+
+    .about-content h2 {
+        font-size: 36px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 15px;
+    }
+
+    .footer-about {
+        max-width: 100%;
+    }
+
+    .newsletter h2 {
+        font-size: 32px;
+    }
+}
+
+@media(max-width: 370px) {
+    .product-image {
+        height: 200px;
+    }
+
+    .header-actions {
+        gap: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+    COMPLIMENTARY SHIPPING ON ORDERS ABOVE YOUR STORE'S MINIMUM
+</div>
+
+<header>
+    <a href="#" class="logo">AURELLE<span>.</span></a>
+
+    <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <button onclick="openCart()" aria-label="Open shopping cart">
+            ♡ <span class="cart-count" id="cartCount">0</span>
+        </button>
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="small">THE NEW SEASON COLLECTION</p>
+        <h1>Elegance in Every Detail.</h1>
+        <p>
+            Discover timeless silhouettes, beautiful fabrics
+            and contemporary styles designed to make every
+            moment unforgettable.
+        </p>
+        <a href="#shop" class="primary-btn">EXPLORE COLLECTION</a>
+    </div>
+</section>
+
+<!-- BENEFITS -->
+
+<section class="benefits">
+    <div class="benefit">
+        <h3>✧ Premium Quality</h3>
+        <p>Beautiful fabrics, made to feel special.</p>
+    </div>
+
+    <div class="benefit">
+        <h3>✧ Elegant Designs</h3>
+        <p>Styles that celebrate your individuality.</p>
+    </div>
+
+    <div class="benefit">
+        <h3>✧ Thoughtful Service</h3>
+        <p>A shopping experience made for you.</p>
+    </div>
+</section>
+
+<!-- COLLECTIONS -->
+
+<section class="section" id="collections">
+
+    <div class="section-heading">
+        <p class="subtitle">DISCOVER YOUR STYLE</p>
+        <h2>Shop Our Collections</h2>
+    </div>
+
+    <div class="categories">
+
+        <a href="#shop" class="category">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Women's casual fashion">
+            <div class="category-info">
+                <h3>Everyday Chic</h3>
+                <span>EXPLORE NOW →</span>
+            </div>
+        </a>
+
+        <a href="#shop" class="category">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85" alt="Elegant women's clothing">
+            <div class="category-info">
+                <h3>Elegant Wear</h3>
+                <span>EXPLORE NOW →</span>
+            </div>
+        </a>
+
+        <a href="#shop" class="category">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Women's fashion outfits">
+            <div class="category-info">
+                <h3>New Arrivals</h3>
+                <span>EXPLORE NOW →</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="section" id="shop">
+
+    <div class="section-heading">
+        <p class="subtitle">HANDPICKED FOR YOU</p>
+        <h2>Our Best Sellers</h2>
+    </div>
+
+    <div class="products">
+
+        <div class="product">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=85" alt="Elegant dress">
+                <span class="tag">BESTSELLER</span>
+            </div>
+            <div class="product-details">
+                <h3>The Classic Dress</h3>
+                <p>Elegant Collection</p>
+                <span class="price">PKR 4,500</span>
+                <button class="add-btn" onclick="addToCart('The Classic Dress',4500)">ADD TO BAG +</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=700&q=85" alt="Fashion outfit">
+                <span class="tag">NEW</span>
+            </div>
+            <div class="product-details">
+                <h3>Modern Chic Outfit</h3>
+                <p>New Season</p>
+                <span class="price">PKR 5,200</span>
+                <button class="add-btn" onclick="addToCart('Modern Chic Outfit',5200)">ADD TO BAG +</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=700&q=85" alt="Women's party dress">
+            </div>
+            <div class="product-details">
+                <h3>The Evening Edit</h3>
+                <p>Party Collection</p>
+                <span class="price">PKR 6,000</span>
+                <button class="add-btn" onclick="addToCart('The Evening Edit',6000)">ADD TO BAG +</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=700&q=85" alt="Women's contemporary outfit">
+                <span class="tag">POPULAR</span>
+            </div>
+            <div class="product-details">
+                <h3>Timeless Ensemble</h3>
+                <p>Signature Collection</p>
+                <span class="price">PKR 4,800</span>
+                <button class="add-btn" onclick="addToCart('Timeless Ensemble',4800)">ADD TO BAG +</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROMOTION -->
+
+<section class="promo">
+    <div>
+        <p>YOUR STYLE, YOUR STORY</p>
+        <h2>Wear Your Confidence.</h2>
+        <p>CELEBRATE BEAUTY. CELEBRATE YOU.</p>
+        <a href="#shop" class="primary-btn">SHOP THE COLLECTION</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+
+    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85" alt="Aurelle fashion collection">
+
+    <div class="about-content">
+        <p class="subtitle">THE AURELLE EXPERIENCE</p>
+
+        <h2>Fashion That Feels Like You.</h2>
+
+        <p>
+            At AURELLE, we believe fashion is more than what you wear.
+            It is a reflection of your personality, confidence and
+            individuality.
+
+            Our collections bring together timeless elegance and
+            contemporary design to create styles you will love
+            wearing every day.
+        </p>
+
+        <a href="#shop" class="dark-btn">DISCOVER MORE</a>
+    </div>
+
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter" id="contact">
+    <h2>A Little Something Special.</h2>
+    <p>Subscribe to receive updates on new collections and exclusive offers.</p>
+
+    <form id="newsletterForm">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit">SUBSCRIBE</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="footer-grid">
+
+        <div>
+            <div class="footer-logo">AURELLE.</div>
+            <p class="footer-about">
+                Discover a world of timeless elegance and modern
+                femininity. Beautiful fashion, created to celebrate you.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <a href="#home">Home</a>
+            <a href="#collections">Collections</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">Our Story</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Customer Care</h3>
+            <a href="#contact">Contact Us</a>
+            <a href="#contact">Shipping Information</a>
+            <a href="#contact">Returns & Exchange</a>
+            <a href="#contact">FAQs</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Follow Us</h3>
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+            <a href="https://www.pinterest.com/" target="_blank">Pinterest</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 AURELLE. ALL RIGHTS RESERVED.
+    </div>
+</footer>
+
+<!-- SHOPPING CART -->
+
+<div class="cart-overlay" id="cartOverlay" onclick="outsideCart(event)">
+    <div class="cart-panel">
+
+        <div class="cart-header">
+            <h2>Your Shopping Bag</h2>
+            <button class="close-cart" onclick="closeCart()">×</button>
+        </div>
+
+        <div id="cartItems">
+            <p>Your bag is currently empty.</p>
+        </div>
+
+        <div class="cart-total" id="cartTotal">
+            Total: PKR 0
+        </div>
+
+        <button class="checkout" onclick="checkout()">CHECKOUT</button>
+
+    </div>
+</div>
+
+<script>
+
+// MOBILE MENU
+
+function toggleMenu() {
+    document.getElementById('navigation').classList.toggle('active');
+}
+
+document.querySelectorAll('#navigation a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('navigation').classList.remove('active');
+    });
+});
+
+// SHOPPING CART
+
+let cart = [];
+
+function addToCart(name, price) {
+
+    const existing = cart.find(item => item.name === name);
+
+    if(existing) {
+        existing.quantity++;
+    } else {
+        cart.push({
+            name: name,
+            price: price,
+            quantity: 1
+        });
+    }
+
+    updateCart();
+
+    alert(name + " added to your shopping bag!");
+}
+
+function updateCart() {
+
+    const cartItems = document.getElementById('cartItems');
+    const cartCount = document.getElementById('cartCount');
+    const cartTotal = document.getElementById('cartTotal');
+
+    let total = 0;
+    let count = 0;
+
+    cartItems.innerHTML = '';
+
+    if(cart.length === 0) {
+        cartItems.innerHTML = '<p>Your bag is currently empty.</p>';
+    }
+
+    cart.forEach((item,index) => {
+
+        total += item.price * item.quantity;
+        count += item.quantity;
+
+        cartItems.innerHTML += `
+            <div class="cart-item">
+                <div>
+                    <strong>${item.name}</strong><br>
+                    PKR ${item.price.toLocaleString()} × ${item.quantity}
+                </div>
+                <button onclick="removeItem(${index})">Remove</button>
+            </div>
+        `;
+    });
+
+    cartCount.textContent = count;
+    cartTotal.textContent = 'Total: PKR ' + total.toLocaleString();
+}
+
+function removeItem(index) {
+    cart.splice(index,1);
+    updateCart();
+}
+
+function openCart() {
+    document.getElementById('cartOverlay').classList.add('active');
+}
+
+function closeCart() {
+    document.getElementById('cartOverlay').classList.remove('active');
+}
+
+function outsideCart(event) {
+    if(event.target.id === 'cartOverlay') {
+        closeCart();
+    }
+}
+
+// DEMO CHECKOUT
+
+function checkout() {
+
+    if(cart.length === 0) {
+        alert('Your shopping bag is empty!');
+        return;
+    }
+
+    alert('Thank you for shopping with AURELLE! Please connect a payment or order system to complete your purchase.');
+}
+
+// NEWSLETTER
+
+document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you for subscribing to AURELLE!');
+    this.reset();
+});
+
+</script>
+
+</body>
+</html>
